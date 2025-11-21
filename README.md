@@ -60,7 +60,7 @@ This project includes 30+ SQL operations grouped into categories:
 ## 💻 How to Use
 
 1. Open your PostgreSQL-compatible SQL editor.
-2. Run the full script: [`SQL_for_GITHUB_1.sql`](SQL_for_GITHUB_1.sql)
+2. Run the full script: [`Order_Management.sql`](https://github.com/deepakp2410/Order-Management-SQL-Project/blob/main/Order_Management.sql)
 3. Examine outputs of each query block to understand different SQL operations.
 
 ## 📝 Example Queries
